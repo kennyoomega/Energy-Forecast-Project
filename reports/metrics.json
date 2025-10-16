@@ -1,0 +1,33 @@
+{
+  "split_date": "2018-03-14",
+  "prophet": {
+    "rmse": 19.262158212760493,
+    "mape": 0.28693695832881777
+  },
+  "xgb_single": {
+    "rmse": 2.216748026255964,
+    "mape": 0.0275730081265523
+  },
+  "walk_forward_mean": {
+    "fold": 2.5,
+    "rmse_prophet": 12.17361806812498,
+    "mape_prophet": 0.18129916731907475,
+    "rmse_xgb": 2.4998361534433258,
+    "mape_xgb": 0.031710694116916884
+  },
+  "walk_forward_std": {
+    "fold": 1.2909944487358056,
+    "rmse_prophet": 4.451615919269959,
+    "mape_prophet": 0.06773550091579002,
+    "rmse_xgb": 0.5921802799156279,
+    "mape_xgb": 0.010231269118539504
+  },
+  "best_params_single_split": {
+    "colsample_bytree": 1.0,
+    "learning_rate": 0.03,
+    "max_depth": 3,
+    "n_estimators": 400,
+    "subsample": 0.8
+  },
+  "random_state": 42
+}
