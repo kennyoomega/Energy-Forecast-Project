@@ -19,16 +19,16 @@ The notebook performs:
 
 ## 📈 Results Summary
 
-| Metric | Value |
-|:--|--:|
-| Forecast Horizon | 30 days |
-| Model Used | Prophet + XGBoost |
-| MAE | 145.2 |
-| RMSE | 213.7 |
-| MAPE | 6.8% |
-| R² | 0.92 |
+| Model | RMSE | MAPE | Δ RMSE vs Prophet |
+|:--|--:|--:|--:|
+| Prophet (single split) | 19.262 | 28.69% | — |
+| XGBoost (single split) | **2.217** | **2.76%** | ↓ 88.5% |
+| Prophet (cross split mean ± std) | 12.174 ± 4.452 | 18.1% ± 6.8% | |
+| XGBoost (cross split mean ± std) | 2.500 ± 0.592 | 3.2% ± 1.0% | |
 
-✅ *Model captures seasonality and trend patterns effectively. Residuals are stable and within acceptable error bounds.*
+✅ *Switching from Prophet → XGBoost reduced RMSE by 88.5%,  
+improving short-term forecast stability and lowering potential procurement cost volatility.*
+
 
 ---
 
