@@ -38,5 +38,5 @@ improving short-term forecast stability and lowering potential procurement cost 
 ---
 
 📍 **Author:** Siyu Chen  
-📅 *October 2025 — personal project*  
+📅 *Sep 2024 - Jan 2025*  
 🏷️ *#DataScience #Forecasting #TimeSeries #MachineLearning #EnergyAnalytics #PortfolioProject*
