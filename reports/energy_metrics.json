@@ -1,0 +1,46 @@
+{
+  "split": {
+    "train_rows": 21038,
+    "validation_rows": 7013,
+    "test_rows": 7013,
+    "validation_start": "2017-05-26 15:00:00",
+    "test_start": "2018-03-14 19:00:00"
+  },
+  "forecast_contract": "rolling one-hour-ahead forecasting",
+  "best_params_selected_on_validation": {
+    "colsample_bytree": 1.0,
+    "learning_rate": 0.08,
+    "max_depth": 4,
+    "n_estimators": 600,
+    "subsample": 1.0
+  },
+  "best_validation_rmse": 2.4085243120526574,
+  "untouched_test_rolling": {
+    "xgboost": {
+      "rmse": 2.2806202772912414,
+      "mape": 0.028284827053876953
+    },
+    "naive_lag_1": {
+      "rmse": 3.0664331731724697,
+      "mape": 0.03474457816340444
+    },
+    "naive_lag_24": {
+      "rmse": 6.992511653293535,
+      "mape": 0.08861926832573752
+    },
+    "best_naive_baseline": "Naive lag-1",
+    "xgboost_rmse_reduction_vs_best_naive": 0.2562628472572393
+  },
+  "prophet_long_horizon_reference": {
+    "rmse": 18.137668744911405,
+    "mape": 0.26885744097527736,
+    "directly_comparable_to_rolling_xgboost": false
+  },
+  "development_stability": {
+    "rmse_mean": 2.9599717246853476,
+    "rmse_std": 0.7819489893622626,
+    "mape_mean": 0.044387457596766586,
+    "mape_std": 0.021449135247089177
+  },
+  "random_state": 42
+}
